@@ -1,5 +1,6 @@
 from flask import Flask
-
+//docker build -t webapp:v1 .
+//docker tag webapp:v1 webapp:v2
 app = Flask(__name__)
 
 @app.route('/')
